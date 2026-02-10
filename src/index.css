@@ -1,0 +1,23 @@
+/* Reset default browser styles */
+/* Without this, you'd see a white flash before the dark background loads */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  min-height: 100vh;
+  background: #0D0F11;
+}
+
+/* Make the app look good on mobile — this is key for using it while trading */
+@viewport {
+  width: device-width;
+}
+
+/* Remove tap highlight on mobile (that blue flash when you tap buttons) */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
